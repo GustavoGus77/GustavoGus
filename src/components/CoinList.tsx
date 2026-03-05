@@ -62,8 +62,8 @@ export default function CoinList({ coins, onAddClick, onCoinClick, onImageSearch
     if (coins.length === 0) {
       return (
         <div className="flex flex-col items-center justify-center py-20 px-4 text-center">
-          <div className="w-20 h-20 bg-[var(--color-charcoal-800)] rounded-full flex items-center justify-center mb-6 border border-white/10">
-            <ImageIcon className="w-10 h-10 text-[var(--color-gold)]" />
+          <div className="w-24 h-24 rounded-2xl overflow-hidden flex items-center justify-center bg-[var(--color-charcoal-800)] border border-white/10 mb-6 shadow-xl">
+            <Logo className="w-16 h-16" />
           </div>
           <h2 className="text-2xl font-bold text-white mb-2 tracking-tight">Sua coleção está vazia</h2>
           <p className="text-zinc-400 max-w-md mb-8">

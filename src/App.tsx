@@ -7,6 +7,7 @@ import CoinDetail from './components/CoinDetail';
 import CoinIdentification from './components/CoinIdentification';
 import ReportGenerator from './components/ReportGenerator';
 import StatsPage from './components/StatsPage';
+import Logo from './components/Logo';
 
 export default function App() {
   const [coins, setCoins] = useState<Coin[]>([]);
@@ -80,8 +81,8 @@ export default function App() {
             className="flex items-center space-x-3 cursor-pointer"
             onClick={() => setView({ type: 'list' })}
           >
-            <div className="bg-[var(--color-gold)] text-white p-2 rounded-lg">
-              <Coins className="w-5 h-5" />
+            <div className="w-10 h-10 rounded-lg overflow-hidden flex items-center justify-center bg-[var(--color-charcoal-800)] border border-white/10">
+              <Logo className="w-8 h-8" />
             </div>
             <h1 className="text-xl font-bold text-white tracking-tight">
               Moneta
